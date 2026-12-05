@@ -18,7 +18,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=300&section=header&text=KYRILLOS%20EMAD&fontSize=70&animation=fadeIn&fontAlignY=35&desc=ELITE%20SOFTWARE%20ARCHITECT%20%7C%20FULL-STACK%20SYSTEMS%20DEVELOPER&descAlignY=60&descSize=20&fontColor=FCA311&customColorList=10,0D1117,100,1F2937" width="100%" alt="Kyrillos Emad - Top Software Architect & Full-Stack Developer Egypt" />
 
 <!-- ⚡ SEO-OPTIMIZED DYNAMIC TITLES -->
-<a href="https://cv.kyrillos.site">
+<a href="https://kyrillos.cv">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=900&size=28&pause=1000&color=FCA311&center=true&vCenter=true&width=900&lines=EXPERT+SOFTWARE+ARCHITECT;BUILDING+RESTAURANT+POS+SYSTEMS+&+CLOUD+ERP;INDUSTRIAL+AUTOMATION+DEVELOPER;PHARMA+GAMP5+COMPLIANT+SOFTWARE+SPECIALIST;CROSS-PLATFORM+MOBILE+APP+DEVELOPER" alt="Hire Top Software Developer Kirollos Emad" />
 </a>
 
@@ -26,7 +26,7 @@
 
 <!-- 🔗 HIGH-CONVERSION CTA BUTTONS -->
 <p align="center">
-  <a href="https://cv.kyrillos.site"><img src="https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge&logo=google-chrome&logoColor=FCA311" height="30" alt="Visit Portfolio"/></a>
+  <a href="https://kyrillos.cv"><img src="https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge&logo=google-chrome&logoColor=FCA311" height="30" alt="Visit Portfolio"/></a>
   <a href="https://eg.linkedin.com/in/kyrillosemad"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn"/></a>
   <a href="https://wa.me/201124259002"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="30" alt="WhatsApp"/></a>
   <a href="mailto:kyrillos@engineer.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email"/></a>
