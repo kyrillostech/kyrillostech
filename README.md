@@ -1,5 +1,19 @@
 <div align="center">
 
+<img src="assets/kyrillos-emad.jpg" width="140" alt="Eng. Kyrillos Emad, HSE trainer and consultant" style="border-radius:50%"/>
+
+## Eng. Kyrillos Emad | م. كيرلس عماد
+
+**HSE trainer and consultant. 8+ years of experience. NEBOSH, IOSH, OSHA.**
+
+[Online HSE Courses](https://hsepro.eu.cc) · [QHSE Training & Consulting](https://qhse.eu.cc) · [YouTube](https://www.youtube.com/@EngKyrillosEmad) · [LinkedIn](https://www.linkedin.com/in/kyrillosemad)
+
+</div>
+
+---
+
+<div align="center">
+
 <!-- 🌌 THE EXECUTIVE GLOBAL HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=300&section=header&text=KIROLLOS%20EMAD&fontSize=70&animation=fadeIn&fontAlignY=35&desc=ELITE%20SOFTWARE%20ARCHITECT%20%7C%20FULL-STACK%20SYSTEMS%20DEVELOPER&descAlignY=60&descSize=20&fontColor=FCA311&customColorList=10,0D1117,100,1F2937" width="100%" alt="Kirollos Emad - Top Software Architect & Full-Stack Developer Egypt" />
 
