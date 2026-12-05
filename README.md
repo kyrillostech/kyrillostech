@@ -4,7 +4,7 @@
 
 ## Eng. Kyrillos Emad | م. كيرلس عماد
 
-**HSE trainer and consultant. 8+ years of experience. NEBOSH, IOSH, OSHA.**
+**HSE (health, safety and environment) trainer and consultant with 8+ years of experience across pharmaceutical, industrial and construction sectors. NEBOSH, IOSH, OSHA.**
 
 [Online HSE Courses](https://hsepro.eu.cc) · [QHSE Training & Consulting](https://qhse.eu.cc) · [Courses (mirror)](https://coursekero.vercel.app) · [HSE Master quizzes](https://hseassessment.eu.cc) · [Website](https://kyrillos.cv) · [YouTube](https://www.youtube.com/@EngKyrillosEmad) · [LinkedIn](https://www.linkedin.com/in/kyrillosemad)
 
